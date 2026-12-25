@@ -24,7 +24,7 @@ E opțională. Textul se citește pe telefon, cu ML Kit de la Google; poza nu se
 ## Ce pleacă de pe telefon
 
 - Către OpenStreetMap (nominatim.openstreetmap.org), doar când ceri adresa după locație: coordonatele din acel moment, ca să primești strada. Permisiunea de locație se cere atunci și poate fi refuzată.
-- Către Google Play: cumpărarea și verificarea abonamentului. Datele cardului le vede doar Google.
+- Către Google Play: cumpărarea și verificarea abonamentului, iar cel mult o dată pe zi sau la cererea ta, dacă există o versiune nouă a aplicației. Datele cardului le vede doar Google.
 - Către Google AdMob, doar în versiunea gratuită: ID-ul de publicitate și alte identificatoare ale dispozitivului, adresa IP, din care se poate estima zona, folosirea aplicației și atingerile reclamelor, date tehnice, cum ar fi durata pornirii și blocările. Google le folosește pentru reclame, statistici și prevenirea fraudei.
 - Toate pleacă prin conexiuni criptate.
 
